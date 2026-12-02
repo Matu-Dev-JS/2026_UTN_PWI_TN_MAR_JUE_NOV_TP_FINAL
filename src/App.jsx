@@ -6,6 +6,7 @@ import RegisterScreen from './Screens/RegisterScreen'
 import NotFoundScreen from './Screens/NotFoundScreen'
 import ContactDetailScreen from './Screens/ContactDetailScreen'
 import { ContactDetailContextProvider } from './Context/ContactDetailContext'
+import './index.css'
 
 export default function App() {
   return (
